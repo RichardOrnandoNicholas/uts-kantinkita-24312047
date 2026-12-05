@@ -1,5 +1,4 @@
 # uts-kantinkita-24312047
-# KantinKita
 
 ## 1. Tujuan Singkat KantinKita
 
