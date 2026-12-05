@@ -8,3 +8,7 @@
 6. **[Issue #11]** Sebagai mahasiswa, saya ingin melihat status pesanan agar mengetahui perkembangan pesanan.
 7. **[Issue #14]** Sebagai pemilik stan, saya ingin memperbarui stok agar ketersediaan menu akurat.
 8. **[Issue #16]** Sebagai pengelola, saya ingin melihat laporan harian agar dapat memantau penjualan.
+
+## Panduan Prioritas
+
+Prioritas tinggi diberikan pada fitur utama yang mendukung transaksi, pemesanan, dan pengelolaan stok. Prioritas sedang diberikan pada fitur pendukung yang meningkatkan kemudahan penggunaan dan pengelolaan sistem.
