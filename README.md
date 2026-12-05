@@ -30,13 +30,4 @@ Menyediakan alur pencatatan transaksi dan pemesanan yang lebih rapi, mudah dipah
 - `docs/issues-20.md`: daftar rancangan 20 GitHub Issue.
 - `docs/labels.md`: daftar label repository.
 
-## Cara menggunakan repository
-Repository ini digunakan sebagai dokumentasi perencanaan proyek UTS Praktik GitHub. Buka tab **Issues** untuk melihat kebutuhan, tab **Code** untuk membaca dokumentasi, dan tab **Activity** untuk memeriksa riwayat commit.
 
-Untuk menyalin repository ke komputer:
-```bash
-git clone https://github.com/RichardOrnandoNicholas/uts-kantinkita-24312047.git
-cd uts-kantinkita-24312047
-```
-
-Proyek ini masih berupa dokumentasi kebutuhan, bukan aplikasi siap dijalankan. Tidak diperlukan API key, token, atau kredensial untuk membaca repository.
